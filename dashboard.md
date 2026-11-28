@@ -63,7 +63,6 @@ gantt
     done daily-digest :done, 2026-11-27 06:35, 2026-11-27 06:36
     done daily-digest :done, 2026-11-28 06:34, 2026-11-28 06:36
     section design
-    idle check-own-prs :done, 2026-11-26 01:09, 2026-11-26 01:09
     idle none :done, 2026-11-27 01:08, 2026-11-27 01:09
     idle pick-work :done, 2026-11-28 01:09, 2026-11-28 01:09
     idle pick-work :done, 2026-11-29 01:08, 2026-11-29 01:09
