@@ -1,4 +1,4 @@
-Updated Mon 30 Nov 2026 03:10 Sydney
+Updated Mon 30 Nov 2026 03:16 Sydney
 
 # RUNNING
 
@@ -10,7 +10,7 @@ Updated Mon 30 Nov 2026 03:10 Sydney
 | 🟡 | design | Adam | waiting on human | pick-work | Mon 30 Nov 01:08 | 1 | Tue 1 Dec 01:00 | [#19](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/19), [#12](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/12) |
 | 🔴 | engineer | Adam | overdue | pick-work | Sat 7 Nov 02:15 | 4 | Tue 1 Dec 02:00 | [#22](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/22), [#21](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/21), [#18](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/18) |
 | 🔴 | reviewer | Adam | overdue | sweep | Sun 29 Nov 05:04 | 1 | Mon 30 Nov 05:00 sweep, and on every pull request | none |
-| 🟢 | research | Adam | working | weekly-watch | Mon 30 Nov 03:10 | 0 so far | Mon 7 Dec 03:00 | [#39](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/39), [#31](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/31) |
+| 🟡 | research | Adam | waiting on human | weekly-watch | Mon 30 Nov 03:10 | 8 | Mon 7 Dec 03:00 | [#47](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/47), [#39](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/39), [#31](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/31) |
 | ⚪ | sales | Melvin | off | none | never |  | off (off until phase 5) | none |
 
 ## Waiting on you
@@ -51,6 +51,7 @@ Updated Mon 30 Nov 2026 03:10 Sydney
 - [#44](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/44) [chief-of-staff] Digest 2026-11-27 (pull request, 68 hours)
 - [#45](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/45) [chief-of-staff] Digest 2026-11-28 (pull request, 44 hours)
 - [#46](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/46) [chief-of-staff] Digest 2026-11-29 (pull request, 20 hours)
+- [#47](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/47) [research] Weekly watch 2026-11-30 (pull request, 0 hours)
 
 ## Timeline
 
@@ -72,7 +73,7 @@ gantt
     done sweep :done, 2026-11-28 05:05, 2026-11-28 05:06
     done sweep :done, 2026-11-29 05:04, 2026-11-29 05:05
     section research
-    working weekly-watch :active, 2026-11-30 03:10, 2026-11-30 03:10
+    done weekly-watch :done, 2026-11-30 03:10, 2026-11-30 03:16
 ```
 
 ## Board
