@@ -71,7 +71,6 @@ gantt
     done digest :done, 2026-12-04 06:34, 2026-12-04 06:35
     done daily-digest :done, 2026-12-05 06:34, 2026-12-05 06:35
     section design
-    idle review-own-prs :done, 2026-12-03 01:09, 2026-12-03 01:09
     idle open-pr-check :done, 2026-12-04 01:09, 2026-12-04 01:09
     idle pick-work :done, 2026-12-05 01:08, 2026-12-05 01:09
     idle pick-work :done, 2026-12-06 01:08, 2026-12-06 01:09
