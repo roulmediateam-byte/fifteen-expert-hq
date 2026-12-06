@@ -1,6 +1,6 @@
 {
-  "updated": "Mon 7 Dec 2026 03:10 Sydney",
-  "updated_utc": "2026-12-06T16:10:16Z",
+  "updated": "Mon 7 Dec 2026 03:16 Sydney",
+  "updated_utc": "2026-12-06T16:16:40Z",
   "paused": false,
   "pause_files": [],
   "direct_commits": [],
@@ -105,14 +105,15 @@
     {
       "name": "research",
       "owner": "Adam",
-      "state": "working",
-      "reason": "",
-      "dot": "🟢",
+      "state": "waiting on human",
+      "reason": "open pull request with no human review",
+      "dot": "🟡",
       "task": "weekly-watch",
       "last_start": "Mon 7 Dec 03:10",
-      "minutes": "0 so far",
+      "minutes": "15",
       "next_run": "Mon 14 Dec 03:00",
       "open_prs": [
+        55,
         47,
         39,
         31
@@ -368,6 +369,12 @@
         "title": "[chief-of-staff] Digest 2026-12-06",
         "kind": "pull request",
         "hours": 20
+      },
+      {
+        "number": 55,
+        "title": "[research] Weekly watch 2026-12-07",
+        "kind": "pull request",
+        "hours": 0
       }
     ]
   },
@@ -390,7 +397,7 @@
     "    done sweep :done, 2026-12-05 05:04, 2026-12-05 05:05",
     "    done sweep :done, 2026-12-06 05:05, 2026-12-06 05:05",
     "    section research",
-    "    working weekly-watch :active, 2026-12-07 03:10, 2026-12-07 03:10",
+    "    done weekly-watch :done, 2026-12-07 03:10, 2026-12-07 03:16",
     "```"
   ],
   "board": {

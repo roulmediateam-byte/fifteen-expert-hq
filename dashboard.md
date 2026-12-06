@@ -1,4 +1,4 @@
-Updated Mon 7 Dec 2026 03:10 Sydney
+Updated Mon 7 Dec 2026 03:16 Sydney
 
 # RUNNING
 
@@ -10,7 +10,7 @@ Updated Mon 7 Dec 2026 03:10 Sydney
 | 🟡 | design | Adam | waiting on human | pick-work | Mon 7 Dec 01:08 | 3 | Tue 8 Dec 01:00 | [#19](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/19), [#12](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/12) |
 | 🔴 | engineer | Adam | overdue | pick-work | Sat 7 Nov 02:15 | 4 | Tue 8 Dec 02:00 | [#22](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/22), [#21](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/21), [#18](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/18) |
 | 🔴 | reviewer | Adam | overdue | sweep | Sun 6 Dec 05:05 | 4 | Mon 7 Dec 05:00 sweep, and on every pull request | none |
-| 🟢 | research | Adam | working | weekly-watch | Mon 7 Dec 03:10 | 0 so far | Mon 14 Dec 03:00 | [#47](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/47), [#39](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/39), [#31](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/31) |
+| 🟡 | research | Adam | waiting on human | weekly-watch | Mon 7 Dec 03:10 | 15 | Mon 14 Dec 03:00 | [#55](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/55), [#47](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/47), [#39](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/39), [#31](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/31) |
 | ⚪ | sales | Melvin | off | none | never |  | off (off until phase 5) | none |
 
 ## Waiting on you
@@ -59,6 +59,7 @@ Updated Mon 7 Dec 2026 03:10 Sydney
 - [#52](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/52) [chief-of-staff] Digest 2026-12-04 (pull request, 68 hours)
 - [#53](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/53) [chief-of-staff] Digest 2026-12-05 (pull request, 44 hours)
 - [#54](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/54) [chief-of-staff] Digest 2026-12-06 (pull request, 20 hours)
+- [#55](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/55) [research] Weekly watch 2026-12-07 (pull request, 0 hours)
 
 ## Timeline
 
@@ -80,7 +81,7 @@ gantt
     done sweep :done, 2026-12-05 05:04, 2026-12-05 05:05
     done sweep :done, 2026-12-06 05:05, 2026-12-06 05:05
     section research
-    working weekly-watch :active, 2026-12-07 03:10, 2026-12-07 03:10
+    done weekly-watch :done, 2026-12-07 03:10, 2026-12-07 03:16
 ```
 
 ## Board
