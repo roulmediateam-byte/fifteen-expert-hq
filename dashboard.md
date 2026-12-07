@@ -1,4 +1,4 @@
-Updated Tue 8 Dec 2026 01:08 Sydney
+Updated Tue 8 Dec 2026 01:09 Sydney
 
 # RUNNING
 
@@ -7,7 +7,7 @@ Updated Tue 8 Dec 2026 01:08 Sydney
 | | Agent | Owner | State | Current or last task | Last run start (Sydney) | Minutes | Next run (Sydney) | Open pull requests |
 |---|---|---|---|---|---|---|---|---|
 | 🟡 | chief-of-staff | Adam | waiting on human | daily-digest | Mon 7 Dec 06:34 | 3 | Tue 8 Dec 06:30 | [#56](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/56), [#54](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/54), [#53](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/53), [#52](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/52), [#51](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/51), [#50](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/50), [#49](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/49), [#48](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/48), [#46](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/46), [#45](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/45), [#44](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/44), [#43](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/43), [#42](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/42), [#41](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/41), [#40](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/40), [#38](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/38), [#37](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/37), [#36](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/36), [#35](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/35), [#34](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/34), [#33](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/33), [#32](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/32), [#30](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/30), [#29](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/29), [#28](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/28), [#27](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/27), [#26](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/26), [#25](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/25), [#23](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/23), [#20](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/20) |
-| 🟢 | design | Adam | working | pr-check | Tue 8 Dec 01:08 | 0 so far | Wed 9 Dec 01:00 | [#19](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/19), [#12](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/12) |
+| 🟡 | design | Adam | waiting on human | pr-check | Tue 8 Dec 01:08 | 3 | Wed 9 Dec 01:00 | [#19](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/19), [#12](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/12) |
 | 🔴 | engineer | Adam | overdue | pick-work | Sat 7 Nov 02:15 | 4 | Tue 8 Dec 02:00 | [#22](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/22), [#21](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/21), [#18](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/18) |
 | 🔴 | reviewer | Adam | overdue | sweep | Mon 7 Dec 05:04 | 3 | Tue 8 Dec 05:00 sweep, and on every pull request | none |
 | 🟡 | research | Adam | waiting on human | weekly-watch | Mon 7 Dec 03:10 | 15 | Mon 14 Dec 03:00 | [#55](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/55), [#47](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/47), [#39](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/39), [#31](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/31) |
@@ -74,10 +74,9 @@ gantt
     done daily-digest :done, 2026-12-06 06:34, 2026-12-06 06:35
     done daily-digest :done, 2026-12-07 06:34, 2026-12-07 06:35
     section design
-    idle pick-work :done, 2026-12-05 01:08, 2026-12-05 01:09
     idle pick-work :done, 2026-12-06 01:08, 2026-12-06 01:09
     idle pick-work :done, 2026-12-07 01:08, 2026-12-07 01:08
-    working pr-check :active, 2026-12-08 01:08, 2026-12-08 01:08
+    idle pr-check :done, 2026-12-08 01:08, 2026-12-08 01:08
     section reviewer
     done sweep :done, 2026-12-05 05:04, 2026-12-05 05:05
     done sweep :done, 2026-12-06 05:05, 2026-12-06 05:05
