@@ -1,4 +1,4 @@
-Updated Thu 10 Dec 2026 01:08 Sydney
+Updated Thu 10 Dec 2026 01:09 Sydney
 
 # RUNNING
 
@@ -76,7 +76,6 @@ gantt
     done daily-digest :done, 2026-12-08 06:34, 2026-12-08 06:35
     done daily-digest :done, 2026-12-09 06:34, 2026-12-09 06:35
     section design
-    idle pick-work :done, 2026-12-07 01:08, 2026-12-07 01:08
     idle pr-check :done, 2026-12-08 01:08, 2026-12-08 01:08
     idle pr-check :done, 2026-12-09 01:08, 2026-12-09 01:08
     idle pick-work :done, 2026-12-10 01:08, 2026-12-10 01:08
