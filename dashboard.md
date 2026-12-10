@@ -1,4 +1,4 @@
-Updated Fri 11 Dec 2026 05:04 Sydney
+Updated Fri 11 Dec 2026 05:05 Sydney
 
 # RUNNING
 
@@ -9,7 +9,7 @@ Updated Fri 11 Dec 2026 05:04 Sydney
 | 🟡 | chief-of-staff | Adam | waiting on human | daily-digest | Thu 10 Dec 06:34 | 2 | Fri 11 Dec 06:30 | [#59](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/59), [#58](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/58), [#57](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/57), [#56](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/56), [#54](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/54), [#53](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/53), [#52](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/52), [#51](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/51), [#50](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/50), [#49](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/49), [#48](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/48), [#46](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/46), [#45](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/45), [#44](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/44), [#43](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/43), [#42](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/42), [#41](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/41), [#40](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/40), [#38](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/38), [#37](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/37), [#36](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/36), [#35](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/35), [#34](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/34), [#33](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/33), [#32](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/32), [#30](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/30), [#29](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/29), [#28](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/28), [#27](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/27), [#26](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/26), [#25](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/25), [#23](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/23), [#20](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/20) |
 | 🟡 | design | Adam | waiting on human | pick-work | Fri 11 Dec 01:07 | 3 | Sat 12 Dec 01:00 | [#19](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/19), [#12](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/12) |
 | 🔴 | engineer | Adam | overdue | pick-work | Sat 7 Nov 02:15 | 4 | Sat 12 Dec 02:00 | [#22](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/22), [#21](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/21), [#18](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/18) |
-| 🟢 | reviewer | Adam | working | sweep | Fri 11 Dec 05:04 | 0 so far | Sat 12 Dec 05:00 sweep, and on every pull request | none |
+| 🟢 | reviewer | Adam | done | sweep | Fri 11 Dec 05:04 | 3 | Sat 12 Dec 05:00 sweep, and on every pull request | none |
 | 🟡 | research | Adam | waiting on human | weekly-watch | Mon 7 Dec 03:10 | 15 | Mon 14 Dec 03:00 | [#55](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/55), [#47](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/47), [#39](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/39), [#31](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/31) |
 | ⚪ | sales | Melvin | off | none | never |  | off (off until phase 5) | none |
 
@@ -84,7 +84,7 @@ gantt
     done sweep :done, 2026-12-08 05:05, 2026-12-08 05:06
     done sweep :done, 2026-12-09 05:04, 2026-12-09 05:05
     done sweep :done, 2026-12-10 05:04, 2026-12-10 05:05
-    working sweep :active, 2026-12-11 05:04, 2026-12-11 05:04
+    done sweep :done, 2026-12-11 05:04, 2026-12-11 05:05
 ```
 
 ## Board
