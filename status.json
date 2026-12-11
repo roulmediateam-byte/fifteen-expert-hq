@@ -1,6 +1,6 @@
 {
-  "updated": "Sat 12 Dec 2026 05:05 Sydney",
-  "updated_utc": "2026-12-11T18:05:15Z",
+  "updated": "Sat 12 Dec 2026 05:06 Sydney",
+  "updated_utc": "2026-12-11T18:06:21Z",
   "paused": false,
   "pause_files": [],
   "direct_commits": [],
@@ -98,12 +98,12 @@
     {
       "name": "reviewer",
       "owner": "Adam",
-      "state": "working",
-      "reason": "",
+      "state": "done",
+      "reason": "Reviewed #60: Pass; all other open pull requests already reviewed",
       "dot": "🟢",
       "task": "[#60](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/60)",
       "last_start": "Sat 12 Dec 05:04",
-      "minutes": "0 so far",
+      "minutes": "5",
       "next_run": "Sun 13 Dec 05:00 sweep, and on every pull request",
       "open_prs": []
     },
@@ -428,10 +428,9 @@
     "    idle pick-work :done, 2026-12-11 01:07, 2026-12-11 01:08",
     "    idle none :done, 2026-12-12 01:07, 2026-12-12 01:08",
     "    section reviewer",
-    "    done sweep :done, 2026-12-09 05:04, 2026-12-09 05:05",
     "    done sweep :done, 2026-12-10 05:04, 2026-12-10 05:05",
     "    done sweep :done, 2026-12-11 05:04, 2026-12-11 05:05",
-    "    working task 60 :active, 2026-12-12 05:04, 2026-12-12 05:05",
+    "    done task 60 :done, 2026-12-12 05:04, 2026-12-12 05:05",
     "```"
   ],
   "board": {
