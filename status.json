@@ -1,6 +1,6 @@
 {
-  "updated": "Mon 14 Dec 2026 03:09 Sydney",
-  "updated_utc": "2026-12-13T16:09:59Z",
+  "updated": "Mon 14 Dec 2026 03:13 Sydney",
+  "updated_utc": "2026-12-13T16:13:09Z",
   "paused": false,
   "pause_files": [],
   "direct_commits": [],
@@ -112,14 +112,15 @@
     {
       "name": "research",
       "owner": "Adam",
-      "state": "working",
-      "reason": "",
-      "dot": "🟢",
+      "state": "waiting on human",
+      "reason": "open pull request with no human review",
+      "dot": "🟡",
       "task": "weekly-watch",
       "last_start": "Mon 14 Dec 03:09",
-      "minutes": "0 so far",
+      "minutes": "6",
       "next_run": "Mon 21 Dec 03:00",
       "open_prs": [
+        63,
         55,
         47,
         39,
@@ -146,6 +147,12 @@
         "title": "[research] Weekly watch 2026-11-16 and first watch list",
         "kind": "pull request",
         "hours": 671
+      },
+      {
+        "number": 63,
+        "title": "[research] Weekly watch 2026-12-14",
+        "kind": "pull request",
+        "hours": 0
       }
     ],
     "Melvin": [
@@ -446,7 +453,7 @@
     "    done task 60 :done, 2026-12-12 05:04, 2026-12-12 05:05",
     "    done sweep :done, 2026-12-13 05:04, 2026-12-13 05:05",
     "    section research",
-    "    working weekly-watch :active, 2026-12-14 03:09, 2026-12-14 03:09",
+    "    done weekly-watch :done, 2026-12-14 03:09, 2026-12-14 03:13",
     "```"
   ],
   "board": {
