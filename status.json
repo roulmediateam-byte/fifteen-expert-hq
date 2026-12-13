@@ -1,6 +1,6 @@
 {
-  "updated": "Mon 14 Dec 2026 05:05 Sydney",
-  "updated_utc": "2026-12-13T18:05:04Z",
+  "updated": "Mon 14 Dec 2026 05:06 Sydney",
+  "updated_utc": "2026-12-13T18:06:31Z",
   "paused": false,
   "pause_files": [],
   "direct_commits": [],
@@ -100,12 +100,12 @@
     {
       "name": "reviewer",
       "owner": "Adam",
-      "state": "working",
-      "reason": "",
+      "state": "done",
+      "reason": "Reviewed 62 and 63, both Pass",
       "dot": "🟢",
       "task": "sweep",
       "last_start": "Mon 14 Dec 05:04",
-      "minutes": "0 so far",
+      "minutes": "3",
       "next_run": "Tue 15 Dec 05:00 sweep, and on every pull request",
       "open_prs": []
     },
@@ -449,10 +449,9 @@
     "    idle check-open-prs :done, 2026-12-13 01:07, 2026-12-13 01:08",
     "    idle none :done, 2026-12-14 01:07, 2026-12-14 01:08",
     "    section reviewer",
-    "    done sweep :done, 2026-12-11 05:04, 2026-12-11 05:05",
     "    done task 60 :done, 2026-12-12 05:04, 2026-12-12 05:05",
     "    done sweep :done, 2026-12-13 05:04, 2026-12-13 05:05",
-    "    working sweep :active, 2026-12-14 05:04, 2026-12-14 05:05",
+    "    done sweep :done, 2026-12-14 05:04, 2026-12-14 05:06",
     "    section research",
     "    done weekly-watch :done, 2026-12-14 03:09, 2026-12-14 03:13",
     "```"
