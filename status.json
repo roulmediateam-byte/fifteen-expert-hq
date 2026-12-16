@@ -1,6 +1,6 @@
 {
-  "updated": "Thu 17 Dec 2026 01:07 Sydney",
-  "updated_utc": "2026-12-16T14:07:55Z",
+  "updated": "Thu 17 Dec 2026 01:08 Sydney",
+  "updated_utc": "2026-12-16T14:08:52Z",
   "paused": false,
   "pause_files": [],
   "direct_commits": [],
@@ -466,7 +466,6 @@
     "    done daily-digest :done, 2026-12-15 06:34, 2026-12-15 06:36",
     "    done daily-digest :done, 2026-12-16 06:34, 2026-12-16 06:36",
     "    section design",
-    "    idle none :done, 2026-12-14 01:07, 2026-12-14 01:08",
     "    idle pick-work :done, 2026-12-15 01:08, 2026-12-15 01:08",
     "    idle pick-work :done, 2026-12-16 01:07, 2026-12-16 01:08",
     "    idle pick-work :done, 2026-12-17 01:07, 2026-12-17 01:07",
