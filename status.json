@@ -1,6 +1,6 @@
 {
-  "updated": "Sat 19 Dec 2026 05:05 Sydney",
-  "updated_utc": "2026-12-18T18:05:33Z",
+  "updated": "Sat 19 Dec 2026 05:07 Sydney",
+  "updated_utc": "2026-12-18T18:07:25Z",
   "paused": false,
   "pause_files": [],
   "direct_commits": [],
@@ -105,12 +105,12 @@
     {
       "name": "reviewer",
       "owner": "Adam",
-      "state": "working",
-      "reason": "",
+      "state": "done",
+      "reason": "Reviewed 68: Pass. Engineer task still missing. No others unreviewed.",
       "dot": "🟢",
       "task": "[#68](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/68)",
       "last_start": "Sat 19 Dec 05:05",
-      "minutes": "0 so far",
+      "minutes": "2",
       "next_run": "Sun 20 Dec 05:00 sweep, and on every pull request",
       "open_prs": []
     },
@@ -484,10 +484,9 @@
     "    idle pick-work :done, 2026-12-18 01:07, 2026-12-18 01:08",
     "    idle pick-work :done, 2026-12-19 01:07, 2026-12-19 01:08",
     "    section reviewer",
-    "    done task 65 :done, 2026-12-16 05:04, 2026-12-16 05:06",
     "    done sweep :done, 2026-12-17 05:04, 2026-12-17 05:06",
     "    done task 67 :done, 2026-12-18 05:04, 2026-12-18 05:06",
-    "    working task 68 :active, 2026-12-19 05:05, 2026-12-19 05:05",
+    "    done task 68 :done, 2026-12-19 05:05, 2026-12-19 05:06",
     "```"
   ],
   "board": {
