@@ -1,4 +1,4 @@
-Updated Sun 20 Dec 2026 05:04 Sydney
+Updated Sun 20 Dec 2026 05:06 Sydney
 
 # RUNNING
 
@@ -9,7 +9,7 @@ Updated Sun 20 Dec 2026 05:04 Sydney
 | 🟡 | chief-of-staff | Adam | waiting on human | daily-digest | Sat 19 Dec 06:34 | 2 | Sun 20 Dec 06:30 | [#69](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/69), [#68](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/68), [#67](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/67), [#66](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/66), [#65](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/65), [#64](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/64), [#62](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/62), [#61](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/61), [#60](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/60), [#59](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/59), [#58](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/58), [#57](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/57), [#56](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/56), [#54](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/54), [#53](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/53), [#52](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/52), [#51](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/51), [#50](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/50), [#49](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/49), [#48](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/48), [#46](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/46), [#45](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/45), [#44](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/44), [#43](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/43), [#42](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/42), [#41](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/41), [#40](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/40), [#38](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/38), [#37](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/37), [#36](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/36), [#35](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/35), [#34](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/34), [#33](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/33), [#32](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/32), [#30](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/30), [#29](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/29), [#28](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/28), [#27](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/27), [#26](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/26), [#25](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/25), [#23](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/23), [#20](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/20) |
 | 🟡 | design | Adam | waiting on human | pick-work | Sun 20 Dec 01:07 | 2 | Mon 21 Dec 01:00 | [#19](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/19), [#12](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/12) |
 | 🔴 | engineer | Adam | overdue | pick-work | Sat 7 Nov 02:15 | 4 | Mon 21 Dec 02:00 | [#22](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/22), [#21](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/21), [#18](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/18) |
-| 🟢 | reviewer | Adam | working | sweep | Sun 20 Dec 05:04 | 0 so far | Mon 21 Dec 05:00 sweep, and on every pull request | none |
+| 🟢 | reviewer | Adam | done | sweep | Sun 20 Dec 05:04 | 2 | Mon 21 Dec 05:00 sweep, and on every pull request | none |
 | 🟡 | research | Adam | waiting on human | weekly-watch | Mon 14 Dec 03:09 | 6 | Mon 21 Dec 03:00 | [#63](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/63), [#55](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/55), [#47](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/47), [#39](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/39), [#31](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/31) |
 | ⚪ | sales | Melvin | off | none | never |  | off (off until phase 5) | none |
 
@@ -91,10 +91,9 @@ gantt
     idle pick-work :done, 2026-12-19 01:07, 2026-12-19 01:08
     idle pick-work :done, 2026-12-20 01:07, 2026-12-20 01:07
     section reviewer
-    done sweep :done, 2026-12-17 05:04, 2026-12-17 05:06
     done task 67 :done, 2026-12-18 05:04, 2026-12-18 05:06
     done task 68 :done, 2026-12-19 05:05, 2026-12-19 05:06
-    working sweep :active, 2026-12-20 05:04, 2026-12-20 05:04
+    done sweep :done, 2026-12-20 05:04, 2026-12-20 05:06
 ```
 
 ## Board
