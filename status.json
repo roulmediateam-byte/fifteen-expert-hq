@@ -1,6 +1,6 @@
 {
-  "updated": "Mon 21 Dec 2026 05:04 Sydney",
-  "updated_utc": "2026-12-20T18:04:55Z",
+  "updated": "Mon 21 Dec 2026 05:13 Sydney",
+  "updated_utc": "2026-12-20T18:13:14Z",
   "paused": false,
   "pause_files": [],
   "direct_commits": [],
@@ -107,12 +107,12 @@
     {
       "name": "reviewer",
       "owner": "Adam",
-      "state": "working",
-      "reason": "",
+      "state": "done",
+      "reason": "70 Pass, 71 Changes needed (three content fixes). Engineer task still missing.",
       "dot": "🟢",
       "task": "sweep",
       "last_start": "Mon 21 Dec 05:04",
-      "minutes": "0 so far",
+      "minutes": "9",
       "next_run": "Tue 22 Dec 05:00 sweep, and on every pull request",
       "open_prs": []
     },
@@ -160,7 +160,7 @@
         "number": 63,
         "title": "[research] Weekly watch 2026-12-14",
         "kind": "pull request",
-        "hours": 169
+        "hours": 170
       }
     ],
     "Melvin": [
@@ -505,10 +505,9 @@
     "    idle pick-work :done, 2026-12-20 01:07, 2026-12-20 01:07",
     "    idle pick-work :done, 2026-12-21 01:07, 2026-12-21 01:08",
     "    section reviewer",
-    "    done task 67 :done, 2026-12-18 05:04, 2026-12-18 05:06",
     "    done task 68 :done, 2026-12-19 05:05, 2026-12-19 05:06",
     "    done sweep :done, 2026-12-20 05:04, 2026-12-20 05:06",
-    "    working sweep :active, 2026-12-21 05:04, 2026-12-21 05:04",
+    "    done sweep :done, 2026-12-21 05:04, 2026-12-21 05:12",
     "    section research",
     "    done weekly-watch :done, 2026-12-21 03:09, 2026-12-21 03:18",
     "```"
@@ -531,7 +530,7 @@
     "[#66](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/66) has been open 118 hours: [chief-of-staff] Digest 2026-12-16",
     "[#65](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/65) has been open 142 hours: [chief-of-staff] Digest 2026-12-15",
     "[#64](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/64) has been open 166 hours: [chief-of-staff] Digest 2026-12-14",
-    "[#63](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/63) has been open 169 hours: [research] Weekly watch 2026-12-14",
+    "[#63](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/63) has been open 170 hours: [research] Weekly watch 2026-12-14",
     "[#62](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/62) has been open 190 hours: [chief-of-staff] Digest 2026-12-13",
     "[#61](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/61) has been open 214 hours: [chief-of-staff] Digest 2026-12-12",
     "[#60](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/60) has been open 238 hours: [chief-of-staff] Digest 2026-12-11",
