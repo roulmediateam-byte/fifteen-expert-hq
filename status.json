@@ -1,6 +1,6 @@
 {
-  "updated": "Sat 26 Dec 2026 06:36 Sydney",
-  "updated_utc": "2026-12-25T19:36:13Z",
+  "updated": "Sat 26 Dec 2026 06:37 Sydney",
+  "updated_utc": "2026-12-25T19:37:33Z",
   "paused": false,
   "pause_files": [],
   "direct_commits": [],
@@ -174,7 +174,7 @@
         "number": 12,
         "title": "[design] Build the one-page website",
         "kind": "pull request",
-        "hours": 1235
+        "hours": 1236
       },
       {
         "number": 20,
@@ -204,13 +204,13 @@
         "number": 22,
         "title": "[engineer] Client portal demo (made-up claims)",
         "kind": "pull request",
-        "hours": 1216
+        "hours": 1217
       },
       {
         "number": 23,
         "title": "[chief-of-staff] Digest 2026-11-06",
         "kind": "pull request",
-        "hours": 1199
+        "hours": 1200
       },
       {
         "number": 24,
@@ -222,37 +222,37 @@
         "number": 25,
         "title": "[chief-of-staff] Digest 2026-11-07",
         "kind": "pull request",
-        "hours": 1175
+        "hours": 1176
       },
       {
         "number": 26,
         "title": "[chief-of-staff] Digest 2026-11-10",
         "kind": "pull request",
-        "hours": 1103
+        "hours": 1104
       },
       {
         "number": 27,
         "title": "[chief-of-staff] Digest 2026-11-12",
         "kind": "pull request",
-        "hours": 1055
+        "hours": 1056
       },
       {
         "number": 28,
         "title": "[chief-of-staff] Digest 2026-11-13",
         "kind": "pull request",
-        "hours": 1031
+        "hours": 1032
       },
       {
         "number": 29,
         "title": "[chief-of-staff] Digest 2026-11-14",
         "kind": "pull request",
-        "hours": 1007
+        "hours": 1008
       },
       {
         "number": 30,
         "title": "[chief-of-staff] Digest 2026-11-15",
         "kind": "pull request",
-        "hours": 983
+        "hours": 984
       },
       {
         "number": 31,
@@ -264,7 +264,7 @@
         "number": 32,
         "title": "[chief-of-staff] Digest 2026-11-16",
         "kind": "pull request",
-        "hours": 959
+        "hours": 960
       },
       {
         "number": 33,
@@ -276,19 +276,19 @@
         "number": 34,
         "title": "[chief-of-staff] Digest 2026-11-18",
         "kind": "pull request",
-        "hours": 911
+        "hours": 912
       },
       {
         "number": 35,
         "title": "[chief-of-staff] Digest 2026-11-19",
         "kind": "pull request",
-        "hours": 887
+        "hours": 888
       },
       {
         "number": 36,
         "title": "[chief-of-staff] Digest 2026-11-20",
         "kind": "pull request",
-        "hours": 863
+        "hours": 864
       },
       {
         "number": 37,
@@ -300,7 +300,7 @@
         "number": 38,
         "title": "[chief-of-staff] Digest 2026-11-22",
         "kind": "pull request",
-        "hours": 815
+        "hours": 816
       },
       {
         "number": 39,
@@ -312,13 +312,13 @@
         "number": 40,
         "title": "[chief-of-staff] Digest 2026-11-23",
         "kind": "pull request",
-        "hours": 791
+        "hours": 792
       },
       {
         "number": 41,
         "title": "[chief-of-staff] Digest 2026-11-24",
         "kind": "pull request",
-        "hours": 767
+        "hours": 768
       },
       {
         "number": 42,
@@ -330,13 +330,13 @@
         "number": 43,
         "title": "[chief-of-staff] Digest 2026-11-26",
         "kind": "pull request",
-        "hours": 719
+        "hours": 720
       },
       {
         "number": 44,
         "title": "[chief-of-staff] Digest 2026-11-27",
         "kind": "pull request",
-        "hours": 695
+        "hours": 696
       },
       {
         "number": 45,
@@ -348,7 +348,7 @@
         "number": 46,
         "title": "[chief-of-staff] Digest 2026-11-29",
         "kind": "pull request",
-        "hours": 647
+        "hours": 648
       },
       {
         "number": 47,
@@ -360,25 +360,25 @@
         "number": 48,
         "title": "[chief-of-staff] Digest 2026-11-30",
         "kind": "pull request",
-        "hours": 623
+        "hours": 624
       },
       {
         "number": 49,
         "title": "[chief-of-staff] Digest 2026-12-01",
         "kind": "pull request",
-        "hours": 599
+        "hours": 600
       },
       {
         "number": 50,
         "title": "[chief-of-staff] Digest 2026-12-02",
         "kind": "pull request",
-        "hours": 575
+        "hours": 576
       },
       {
         "number": 51,
         "title": "[chief-of-staff] Digest 2026-12-03",
         "kind": "pull request",
-        "hours": 551
+        "hours": 552
       },
       {
         "number": 52,
@@ -462,31 +462,31 @@
         "number": 66,
         "title": "[chief-of-staff] Digest 2026-12-16",
         "kind": "pull request",
-        "hours": 239
+        "hours": 240
       },
       {
         "number": 67,
         "title": "[chief-of-staff] Digest 2026-12-17",
         "kind": "pull request",
-        "hours": 215
+        "hours": 216
       },
       {
         "number": 68,
         "title": "[chief-of-staff] Digest 2026-12-18",
         "kind": "pull request",
-        "hours": 191
+        "hours": 192
       },
       {
         "number": 69,
         "title": "[chief-of-staff] Digest 2026-12-19",
         "kind": "pull request",
-        "hours": 167
+        "hours": 168
       },
       {
         "number": 70,
         "title": "[chief-of-staff] Digest 2026-12-20",
         "kind": "pull request",
-        "hours": 143
+        "hours": 144
       },
       {
         "number": 71,
@@ -498,7 +498,7 @@
         "number": 72,
         "title": "[chief-of-staff] Digest 2026-12-21",
         "kind": "pull request",
-        "hours": 119
+        "hours": 120
       },
       {
         "number": 73,
@@ -568,13 +568,13 @@
     "[#75](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/75) has been open 48 hours: [chief-of-staff] Digest 2026-12-24",
     "[#74](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/74) has been open 72 hours: [chief-of-staff] Digest 2026-12-23",
     "[#73](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/73) has been open 96 hours: [chief-of-staff] Digest 2026-12-22",
-    "[#72](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/72) has been open 119 hours: [chief-of-staff] Digest 2026-12-21",
+    "[#72](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/72) has been open 120 hours: [chief-of-staff] Digest 2026-12-21",
     "[#71](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/71) has been open 123 hours: [research] Weekly watch 2026-12-21",
-    "[#70](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/70) has been open 143 hours: [chief-of-staff] Digest 2026-12-20",
-    "[#69](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/69) has been open 167 hours: [chief-of-staff] Digest 2026-12-19",
-    "[#68](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/68) has been open 191 hours: [chief-of-staff] Digest 2026-12-18",
-    "[#67](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/67) has been open 215 hours: [chief-of-staff] Digest 2026-12-17",
-    "[#66](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/66) has been open 239 hours: [chief-of-staff] Digest 2026-12-16",
+    "[#70](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/70) has been open 144 hours: [chief-of-staff] Digest 2026-12-20",
+    "[#69](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/69) has been open 168 hours: [chief-of-staff] Digest 2026-12-19",
+    "[#68](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/68) has been open 192 hours: [chief-of-staff] Digest 2026-12-18",
+    "[#67](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/67) has been open 216 hours: [chief-of-staff] Digest 2026-12-17",
+    "[#66](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/66) has been open 240 hours: [chief-of-staff] Digest 2026-12-16",
     "[#65](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/65) has been open 264 hours: [chief-of-staff] Digest 2026-12-15",
     "[#64](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/64) has been open 288 hours: [chief-of-staff] Digest 2026-12-14",
     "[#63](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/63) has been open 291 hours: [research] Weekly watch 2026-12-14",
@@ -589,41 +589,41 @@
     "[#54](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/54) has been open 480 hours: [chief-of-staff] Digest 2026-12-06",
     "[#53](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/53) has been open 504 hours: [chief-of-staff] Digest 2026-12-05",
     "[#52](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/52) has been open 528 hours: [chief-of-staff] Digest 2026-12-04",
-    "[#51](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/51) has been open 551 hours: [chief-of-staff] Digest 2026-12-03",
-    "[#50](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/50) has been open 575 hours: [chief-of-staff] Digest 2026-12-02",
-    "[#49](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/49) has been open 599 hours: [chief-of-staff] Digest 2026-12-01",
-    "[#48](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/48) has been open 623 hours: [chief-of-staff] Digest 2026-11-30",
+    "[#51](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/51) has been open 552 hours: [chief-of-staff] Digest 2026-12-03",
+    "[#50](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/50) has been open 576 hours: [chief-of-staff] Digest 2026-12-02",
+    "[#49](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/49) has been open 600 hours: [chief-of-staff] Digest 2026-12-01",
+    "[#48](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/48) has been open 624 hours: [chief-of-staff] Digest 2026-11-30",
     "[#47](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/47) has been open 627 hours: [research] Weekly watch 2026-11-30",
-    "[#46](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/46) has been open 647 hours: [chief-of-staff] Digest 2026-11-29",
+    "[#46](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/46) has been open 648 hours: [chief-of-staff] Digest 2026-11-29",
     "[#45](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/45) has been open 672 hours: [chief-of-staff] Digest 2026-11-28",
-    "[#44](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/44) has been open 695 hours: [chief-of-staff] Digest 2026-11-27",
-    "[#43](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/43) has been open 719 hours: [chief-of-staff] Digest 2026-11-26",
+    "[#44](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/44) has been open 696 hours: [chief-of-staff] Digest 2026-11-27",
+    "[#43](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/43) has been open 720 hours: [chief-of-staff] Digest 2026-11-26",
     "[#42](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/42) has been open 744 hours: [chief-of-staff] Digest 2026-11-25",
-    "[#41](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/41) has been open 767 hours: [chief-of-staff] Digest 2026-11-24",
-    "[#40](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/40) has been open 791 hours: [chief-of-staff] Digest 2026-11-23",
+    "[#41](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/41) has been open 768 hours: [chief-of-staff] Digest 2026-11-24",
+    "[#40](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/40) has been open 792 hours: [chief-of-staff] Digest 2026-11-23",
     "[#39](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/39) has been open 795 hours: [research] Weekly watch 2026-11-23",
-    "[#38](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/38) has been open 815 hours: [chief-of-staff] Digest 2026-11-22",
+    "[#38](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/38) has been open 816 hours: [chief-of-staff] Digest 2026-11-22",
     "[#37](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/37) has been open 840 hours: [chief-of-staff] Digest 2026-11-21",
-    "[#36](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/36) has been open 863 hours: [chief-of-staff] Digest 2026-11-20",
-    "[#35](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/35) has been open 887 hours: [chief-of-staff] Digest 2026-11-19",
-    "[#34](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/34) has been open 911 hours: [chief-of-staff] Digest 2026-11-18",
+    "[#36](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/36) has been open 864 hours: [chief-of-staff] Digest 2026-11-20",
+    "[#35](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/35) has been open 888 hours: [chief-of-staff] Digest 2026-11-19",
+    "[#34](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/34) has been open 912 hours: [chief-of-staff] Digest 2026-11-18",
     "[#33](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/33) has been open 936 hours: [chief-of-staff] Digest 2026-11-17",
-    "[#32](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/32) has been open 959 hours: [chief-of-staff] Digest 2026-11-16",
+    "[#32](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/32) has been open 960 hours: [chief-of-staff] Digest 2026-11-16",
     "[#31](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/31) has been open 963 hours: [research] Weekly watch 2026-11-16 and first watch list",
-    "[#30](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/30) has been open 983 hours: [chief-of-staff] Digest 2026-11-15",
-    "[#29](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/29) has been open 1007 hours: [chief-of-staff] Digest 2026-11-14",
-    "[#28](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/28) has been open 1031 hours: [chief-of-staff] Digest 2026-11-13",
-    "[#27](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/27) has been open 1055 hours: [chief-of-staff] Digest 2026-11-12",
-    "[#26](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/26) has been open 1103 hours: [chief-of-staff] Digest 2026-11-10",
-    "[#25](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/25) has been open 1175 hours: [chief-of-staff] Digest 2026-11-07",
+    "[#30](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/30) has been open 984 hours: [chief-of-staff] Digest 2026-11-15",
+    "[#29](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/29) has been open 1008 hours: [chief-of-staff] Digest 2026-11-14",
+    "[#28](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/28) has been open 1032 hours: [chief-of-staff] Digest 2026-11-13",
+    "[#27](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/27) has been open 1056 hours: [chief-of-staff] Digest 2026-11-12",
+    "[#26](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/26) has been open 1104 hours: [chief-of-staff] Digest 2026-11-10",
+    "[#25](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/25) has been open 1176 hours: [chief-of-staff] Digest 2026-11-07",
     "[#24](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/24) has been open 1182 hours: [setup] Adopt a reviewed part of ECC for the agents",
-    "[#23](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/23) has been open 1199 hours: [chief-of-staff] Digest 2026-11-06",
-    "[#22](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/22) has been open 1216 hours: [engineer] Client portal demo (made-up claims)",
+    "[#23](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/23) has been open 1200 hours: [chief-of-staff] Digest 2026-11-06",
+    "[#22](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/22) has been open 1217 hours: [engineer] Client portal demo (made-up claims)",
     "[#21](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/21) has been open 1218 hours: [engineer] Worker console demo (made-up claims)",
     "[#20](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/20) has been open 1219 hours: [chief-of-staff] Digest 2026-11-05",
     "[#19](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/19) has been open 1219 hours: [design] Add the page checklist",
     "[#18](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/18) has been open 1219 hours: [engineer] Add a first passing smoke test in prototype/",
-    "[#12](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/12) has been open 1235 hours: [design] Build the one-page website",
+    "[#12](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/12) has been open 1236 hours: [design] Build the one-page website",
     "[#12](https://github.com/roulmediateam-byte/fifteen-expert-hq/issues/12) from design changes files outside its folders: PROJECT_STATE.md, ops/links.md"
   ],
   "sydney_date": "2026-12-26"
