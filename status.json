@@ -1,6 +1,6 @@
 {
-  "updated": "Thu 31 Dec 2026 05:05 Sydney",
-  "updated_utc": "2026-12-30T18:05:25Z",
+  "updated": "Thu 31 Dec 2026 05:06 Sydney",
+  "updated_utc": "2026-12-30T18:06:51Z",
   "paused": false,
   "pause_files": [],
   "direct_commits": [],
@@ -117,12 +117,12 @@
     {
       "name": "reviewer",
       "owner": "Adam",
-      "state": "working",
-      "reason": "",
+      "state": "done",
+      "reason": "Reviewed #82: Pass; every other open pull request already reviewed",
       "dot": "🟢",
       "task": "sweep",
       "last_start": "Thu 31 Dec 05:04",
-      "minutes": "0 so far",
+      "minutes": "2",
       "next_run": "Fri 1 Jan 05:00 sweep, and on every pull request",
       "open_prs": []
     },
@@ -585,7 +585,7 @@
     "    done sweep :done, 2026-12-28 05:04, 2026-12-28 05:11",
     "    done sweep :done, 2026-12-29 05:04, 2026-12-29 05:06",
     "    done sweep :done, 2026-12-30 05:04, 2026-12-30 05:06",
-    "    working sweep :active, 2026-12-31 05:04, 2026-12-31 05:05",
+    "    done sweep :done, 2026-12-31 05:04, 2026-12-31 05:06",
     "```"
   ],
   "board": {
